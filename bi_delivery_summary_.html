@@ -1002,7 +1002,7 @@ html, body {
       <div class="item" draggable="true" data-si="3" data-ii="0">
         <span class="item-drag-handle">⠿</span>
         <div class="item-dot dot-a"></div>
-        <div class="item-text">Profitability App QS-2776<span class="sub-badge sub-empty" title="Add sub-tasks" onclick="event.stopPropagation();toggleSubs(3,0)">☐ +</span></div>
+        <div class="item-text">x Apps archived from QS-2894<span class="sub-badge sub-empty" title="Add sub-tasks" onclick="event.stopPropagation();toggleSubs(3,0)">☐ +</span></div>
         
         <span class="tag ta">in progress</span>
       </div>
@@ -1097,61 +1097,29 @@ html, body {
 <div class="modal-overlay" id="modal">
   <div class="modal">
     <div class="modal-head">
-      <span class="modal-title" id="modal-title">Edit — Other Requests</span>
+      <span class="modal-title" id="modal-title">Edit — Qlik → Power BI Migration — Redundant Apps Archived</span>
       <button class="modal-close" onclick="closeModal()">×</button>
     </div>
     <div class="modal-body" id="modal-body">
-    <div class="field"><label>Section title</label><input id="edit-title" value="Other Requests"></div>
-    <div class="field"><label>Icon</label><input id="edit-icon" value="◈" style="width:60px"></div>
+    <div class="field"><label>Section title</label><input id="edit-title" value="Qlik → Power BI Migration — Redundant Apps Archived"></div>
+    <div class="field"><label>Icon</label><input id="edit-icon" value="⊘" style="width:60px"></div>
     <div class="field">
       <label>Items</label>
       <div id="edit-items">
         
           <div class="edit-item-row">
-            <span class="edit-item-text">feat:Actual vs Budget analysis <span style="color:var(--muted2)">[]</span></span>
+            <span class="edit-item-text">feat:x Apps archived from QS-2894 <span style="color:var(--muted2)">[]</span></span>
             <div class="edit-item-actions">
-              <button class="icon-btn" onclick="openEditItem(1,0)">✎</button>
-              <button class="icon-btn del" onclick="deleteItem(1,0)">✕</button>
-            </div>
-          </div>
-        
-          <div class="edit-item-row">
-            <span class="edit-item-text">feat:Optical Dashboard QS-2840 <span style="color:var(--muted2)">[]</span></span>
-            <div class="edit-item-actions">
-              <button class="icon-btn" onclick="openEditItem(1,1)">✎</button>
-              <button class="icon-btn del" onclick="deleteItem(1,1)">✕</button>
-            </div>
-          </div>
-        
-          <div class="edit-item-row">
-            <span class="edit-item-text">feat:KPI tracker - townhall/board (Anna) <span style="color:var(--muted2)">[]</span></span>
-            <div class="edit-item-actions">
-              <button class="icon-btn" onclick="openEditItem(1,2)">✎</button>
-              <button class="icon-btn del" onclick="deleteItem(1,2)">✕</button>
-            </div>
-          </div>
-        
-          <div class="edit-item-row">
-            <span class="edit-item-text">feat:Daily Sales / Daily Membership (phase 2) QS-2839  <span style="color:var(--muted2)">[]</span></span>
-            <div class="edit-item-actions">
-              <button class="icon-btn" onclick="openEditItem(1,3)">✎</button>
-              <button class="icon-btn del" onclick="deleteItem(1,3)">✕</button>
-            </div>
-          </div>
-        
-          <div class="edit-item-row">
-            <span class="edit-item-text">feat:Qlik stocktake QS-2894 (decommission apps)  <span style="color:var(--muted2)">[JAN]</span></span>
-            <div class="edit-item-actions">
-              <button class="icon-btn" onclick="openEditItem(1,4)">✎</button>
-              <button class="icon-btn del" onclick="deleteItem(1,4)">✕</button>
+              <button class="icon-btn" onclick="openEditItem(3,0)">✎</button>
+              <button class="icon-btn del" onclick="deleteItem(3,0)">✕</button>
             </div>
           </div>
         
       </div>
-      <button class="btn" style="margin-top:10px;width:100%;justify-content:center" onclick="openAddItem(1)">+ Add item</button>
+      <button class="btn" style="margin-top:10px;width:100%;justify-content:center" onclick="openAddItem(3)">+ Add item</button>
     </div>
     <div class="field" style="border-top:1px solid var(--border);padding-top:12px;margin-top:4px">
-      <button class="btn" style="color:var(--red);border-color:rgba(248,81,73,0.3);width:100%;justify-content:center" onclick="deleteBlock(1)">Delete section</button>
+      <button class="btn" style="color:var(--red);border-color:rgba(248,81,73,0.3);width:100%;justify-content:center" onclick="deleteBlock(3)">Delete section</button>
     </div>
   </div>
     <div class="modal-foot">
@@ -2165,7 +2133,7 @@ html, body {
         "title": "Qlik → Power BI Migration — Redundant Apps Archived",
         "items": [
           {
-            "text": "Profitability App QS-2776",
+            "text": "x Apps archived from QS-2894",
             "month": "",
             "status": "in progress",
             "prefix": "feat:"
