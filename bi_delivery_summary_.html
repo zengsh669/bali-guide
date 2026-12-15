@@ -714,7 +714,7 @@ html, body {
       <div class="item" draggable="true" data-si="0" data-ii="0">
         <span class="item-drag-handle">⠿</span>
         <div class="item-dot dot-a"></div>
-        <div class="item-text has-subs" onclick="toggleSubs(0,0)">DBT Project<span class="sub-badge" title="Show sub-tasks" onclick="event.stopPropagation();toggleSubs(0,0)">▸ 0/2</span></div>
+        <div class="item-text">DBT Project<span class="sub-badge sub-empty" title="Add sub-tasks" onclick="event.stopPropagation();toggleSubs(0,0)">☐ +</span></div>
         
         <span class="tag ta">in progress</span>
       </div>
@@ -723,7 +723,7 @@ html, body {
       <div class="item" draggable="true" data-si="0" data-ii="1">
         <span class="item-drag-handle">⠿</span>
         <div class="item-dot dot-a"></div>
-        <div class="item-text">D4W(Live)<span class="sub-badge sub-empty" title="Add sub-tasks" onclick="event.stopPropagation();toggleSubs(0,1)">☐ +</span></div>
+        <div class="item-text has-subs" onclick="toggleSubs(0,1)">D4W(Live)<span class="sub-badge" title="Show sub-tasks" onclick="event.stopPropagation();toggleSubs(0,1)">▸ 0/1</span></div>
         
         <span class="tag ta">in progress</span>
       </div>
@@ -2062,23 +2062,19 @@ html, body {
             "text": "DBT Project",
             "month": "",
             "status": "in progress",
-            "prefix": "feat:",
-            "subtasks": [
-              {
-                "text": "replicate silver models",
-                "done": false
-              },
-              {
-                "text": "replicate gold models",
-                "done": false
-              }
-            ]
+            "prefix": "feat:"
           },
           {
             "text": "D4W(Live)",
             "month": "",
             "status": "in progress",
-            "prefix": "feat:"
+            "prefix": "feat:",
+            "subtasks": [
+              {
+                "text": "qs-2715 dental financial dashboard model",
+                "done": false
+              }
+            ]
           },
           {
             "text": "Fabric Migration",
